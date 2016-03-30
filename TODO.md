@@ -1,0 +1,13 @@
+### Add documentation to AST constructors
+
+Many of the AST constructors do not currently have doxygen comments to provide documentation. Adding these is a straightforward, tedious task, and very helpful task. I.e. https://github.com/cleishm/libcypher-parser/blob/v0.1.0/src/lib/cypher-parser.h#L524-L899
+
+
+### Add accessor methods for AST nodes
+
+Many of the AST nodes do not currently have functions exposed for accessing their attributes (e.g. [like the `CYPHER_AST_COLLECTION` node does](https://github.com/cleishm/libcypher-parser/blob/v0.1.0/src/lib/cypher-parser.h#L901-L926)).
+
+
+### Add tests for parsing
+
+There are very few automated tests covering parsing of the Cypher grammar, and adding more would be a wonderful contribution. See 
