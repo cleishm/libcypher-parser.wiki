@@ -1,6 +1,6 @@
 ### What kind of grammar does libcypher-parser use?
 
-libcypher-parser uses a [Parsing Expression Grammar (PEG)](https://en.wikipedia.org/wiki/Parsing_expression_grammar), which is also the [same approach that Neo4j uses in its Cypher implementation](https://github.com/neo4j/neo4j/commit/964e4051031c61373c79896c09881c372e812a69)).
+libcypher-parser uses a [Parsing Expression Grammar (PEG)](https://en.wikipedia.org/wiki/Parsing_expression_grammar), which is also the [same approach that Neo4j uses in its Cypher implementation](https://github.com/neo4j/neo4j/commit/964e4051031c61373c79896c09881c372e812a69) (both were implemented by [@cleishm](https://github.com/cleishm)).
 
 PEG's are a relatively new approach to describing language grammars, that offer some advantages for parsing software programming languages, such as ease of description, easier error handling and performance.
 
