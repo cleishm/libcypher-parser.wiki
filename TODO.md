@@ -8,6 +8,10 @@
     Many of the AST nodes do not currently have functions exposed for accessing their attributes (e.g. [like the `CYPHER_AST_COLLECTION` node does](https://github.com/cleishm/libcypher-parser/blob/v0.1.0/src/lib/cypher-parser.h#L901-L926)).
 
 
+* Pretty printing
+
+    What good is a full AST, containing all the information needed to render out (including comment nodes), if there isn't an easy way to create a pretty rendering?
+
 * Semantic checking of ASTs
 
     To provide much more interesting linting of cypher statements, it is necessary to add a complete semantic checking feature, which would take a parsed AST and evaluate a variety of semantic rules against it, including type checking.
