@@ -8,6 +8,11 @@
     Many of the AST nodes do not currently have functions exposed for accessing their attributes (e.g. [like the `CYPHER_AST_COLLECTION` node does](https://github.com/cleishm/libcypher-parser/blob/v0.1.0/src/lib/cypher-parser.h#L901-L926)).
 
 
+* Semantic checking of ASTs
+
+To provide much more interesting linting of cypher statements, it is necessary to add a complete semantic checking feature, which would take a parsed AST and evaluate a variety of semantic rules against it, including type checking.
+
+
 * Add tests for parsing
 
     There are very few automated tests covering parsing of the Cypher grammar, and adding more would be a wonderful contribution. See https://github.com/cleishm/libcypher-parser/blob/v0.1.0/tests/check_command.c as an example, although it may be helpful to assert on an AST rendering to a memstream, instead of checking each node separately.
