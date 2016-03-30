@@ -22,10 +22,11 @@
 
     leg is a great tool, but has many shortcomings that had to be worked around. There are many improvements that could be made to leg, which would simplify the libcypher-parser implementation and provide performance advantages. These include:
     
-    * Adding parameterized rules
-    * Supporting per-rule types for $$
-    * Adding memoization (packrat parsing)
-    * Collection of results within repeating rules
-    * Built-in tracking of input ranges and rows/columns of input
-    * Built-in error handling and recovery, including labeling of rules (ref: http://arxiv.org/pdf/1405.6646v1.pdf, http://arxiv.org/pdf/1405.6646.pdf)
-    * Addition of cut point operators (ref: http://ialab.cs.tsukuba.ac.jp/~mizusima/publications/paste513-mizushima.pdf, http://ceur-ws.org/Vol-1269/paper232.pdf)
+    * Handling of exceptional conditions (e.g. failures in malloc/realloc or in rules - libcypher-parser currently replaces the use of malloc/realloc/etc in leg output to use longjmp's when failures occur).
+    * Adding parameterized rules.
+    * Supporting per-rule types for `$$`.
+    * Adding memoization (packrat parsing).
+    * Collection of results within repeating rules.
+    * Built-in tracking of input ranges and rows/columns of input.
+    * Built-in error handling and recovery, including labeling of rules (ref: http://arxiv.org/pdf/1405.6646v1.pdf, http://arxiv.org/pdf/1405.6646.pdf).
+    * Addition of cut point operators (ref: http://ialab.cs.tsukuba.ac.jp/~mizusima/publications/paste513-mizushima.pdf, http://ceur-ws.org/Vol-1269/paper232.pdf).
