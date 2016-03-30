@@ -11,3 +11,13 @@
 * Add tests for parsing
 
     There are very few automated tests covering parsing of the Cypher grammar, and adding more would be a wonderful contribution. See https://github.com/cleishm/libcypher-parser/blob/v0.1.0/tests/check_command.c as an example, although it may be helpful to assert on an AST rendering to a memstream, instead of checking each node separately.
+
+
+* Improvements to [leg](http://piumarta.com/software/peg/)
+
+    leg is a great tool, but has many shortcomings that had to be worked around. There are many improvements that could be made to leg, which would simplify the libcypher-parser implementation and provide performance advantages. These include:
+    
+    * Adding parameterized rules
+    * Supporting per-rule types for $$
+    * Adding memoization (packrat parsing)
+    * Collection of results within repeating rules
