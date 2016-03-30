@@ -4,4 +4,4 @@ libcypher-parser uses a [Parsing Expression Grammar (PEG)](https://en.wikipedia.
 
 PEG's are a relatively new approach to describing language grammars, that offer some advantages for machine-interpreted languages, such as software programming languages, such as ease of description, easier error handling and performance.
 
-libcypher-parser uses a [PEG implementation called leg](http://piumarta.com/software/peg/), which generates C code.
+libcypher-parser uses a [PEG implementation called leg](http://piumarta.com/software/peg/), which generates C code. You can see the entire grammar here: https://github.com/cleishm/libcypher-parser/blob/master/src/lib/parser.leg
